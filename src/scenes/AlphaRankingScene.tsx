@@ -39,6 +39,8 @@ import hisagi_z from "../assets/hisagi.png";
 import hisagi_zSplash from "../assets/hisagi_z-splash.png";
 import flanderszao from "../assets/flanderszao.png";
 import flanderszaoSplash from "../assets/chunli-classic.gif";
+import not_vinicius1 from "../assets/not_vinicius1.png";
+import not_vinicius1Splash from "../assets/chunli-classic.gif";
 
 
 type Player = {
@@ -144,6 +146,10 @@ const PLAYER_ASSETS: Record<string, { avatar: string; splash: string }> = {
     flanderszao: {
         avatar: flanderszao,
         splash: flanderszaoSplash,
+    },
+    not_vinicius1: {
+        avatar: not_vinicius1,
+        splash: not_vinicius1Splash,
     }
 };
 
